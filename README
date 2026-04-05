@@ -1,13 +1,9 @@
-# 🐱 kitty-say
+🐱 kitty-say
 
 A minimal cross-platform CLI app written in Rust.
-
 A `cowsay`-like tool, but with a cat that translates text into a "cat language".
 
-
----
-
-## ✨ Features
+Features
 
 - Translates text into "cat language"
 - ASCII cat 🐾
