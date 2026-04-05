@@ -1,0 +1,46 @@
+# 🐱 kitty-say
+
+A minimal cross-platform CLI app written in Rust.
+
+A `cowsay`-like tool, but with a cat that translates text into a "cat language".
+
+
+---
+
+## ✨ Features
+
+- Translates text into "cat language"
+- ASCII cat 🐾
+- Preserves spaces and punctuation
+- Non-English letters → `???`
+- Works without input (random phrase)
+- Very small binary size
+
+
+Usage
+With text:
+kitty-say Hello, world!
+
+
+Only English is supported
+
+
+Example:
+Hello!
+↓
+hss eh'r mrl mrl mro!
+
+Example Output:
+
+)     /\__/\ 
+( =/   • •   \=
+-------U-U------------------
+| hss eh'r mrl mrl mro!    |
+----------------------------
+
+Ideas for update:
+
+Colored output
+Better and diffrent ASCII cats
+Multiline input support
+--raw flag (no frame)
